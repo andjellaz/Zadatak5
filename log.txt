@@ -1,0 +1,2 @@
+[2026-06-29 15:13:31] Tip: GET | Server: https://api.example.com/users
+[2026-06-29 15:13:31] Tip: POST | Server: https://api.example.com/login
